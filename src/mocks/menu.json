@@ -1,0 +1,69 @@
+{
+  "brand": {
+    "name": "Sucursal Centro",
+    "restaurant": "Taquería Tradición",
+    "tagline": "Cocina mexicana fresca para kiosco o mesa",
+    "logo": "TC"
+  },
+  "categories": [
+    { "id": "food", "label": "COMIDA" },
+    { "id": "drinks", "label": "BEBIDAS" },
+    { "id": "desserts", "label": "POSTRES" }
+  ],
+  "subcategories": [
+    { "id": "tacos", "categoryId": "food", "label": "Tacos" },
+    { "id": "ensaladas", "categoryId": "food", "label": "Ensaladas" },
+    { "id": "mariscos", "categoryId": "food", "label": "Mariscos" },
+    { "id": "pizzas", "categoryId": "food", "label": "Pizzas" },
+    { "id": "hamburguesas", "categoryId": "food", "label": "Hamburguesas" },
+    { "id": "aguas", "categoryId": "drinks", "label": "Aguas" },
+    { "id": "refrescos", "categoryId": "drinks", "label": "Refrescos" },
+    { "id": "cafes", "categoryId": "drinks", "label": "Cafés" },
+    { "id": "pasteles", "categoryId": "desserts", "label": "Pasteles" },
+    { "id": "helados", "categoryId": "desserts", "label": "Helados" }
+  ],
+  "dishes": [
+    { "id": "taco-al-pastor", "categoryId": "food", "subcategoryId": "tacos", "name": "Taco al Pastor", "description": "Tortilla suave con carne adobada, piña y salsas de la casa.", "price": 42,
+      "options": [
+        { "id": "salsas", "title": "Salsa", "type": "single", "choices": [ { "id": "verde", "label": "Verde", "price": 0 }, { "id": "roja", "label": "Roja", "price": 0 }, { "id": "chipotle", "label": "Chipotle", "price": 2 } ] },
+        { "id": "extras", "title": "Extras", "type": "multiple", "choices": [ { "id": "cebolla_extra", "label": "Cebolla extra", "price": 3 }, { "id": "limon", "label": "Limón", "price": 0 }, { "id": "queso", "label": "Queso", "price": 6 } ] }
+      ]
+    },
+    { "id": "taco-bistec", "categoryId": "food", "subcategoryId": "tacos", "name": "Taco de Bistec", "description": "Bistec asado con cebolla, cilantro y salsa tatemada.", "price": 46,
+      "options": [
+        { "id": "salsas", "title": "Salsa", "type": "single", "choices": [ { "id": "verde", "label": "Verde", "price": 0 }, { "id": "roja", "label": "Roja", "price": 0 }, { "id": "chipotle", "label": "Chipotle", "price": 2 } ] },
+        { "id": "extras", "title": "Extras", "type": "multiple", "choices": [ { "id": "cebolla_extra", "label": "Cebolla extra", "price": 3 }, { "id": "limon", "label": "Limón", "price": 0 }, { "id": "queso", "label": "Queso", "price": 6 } ] }
+      ]
+    },
+    { "id": "ensalada-mexicana", "categoryId": "food", "subcategoryId": "ensaladas", "name": "Ensalada Mexicana", "description": "Mix fresco con aderezo de limón y queso panela.", "price": 68,
+      "options": [
+        { "id": "proteina", "title": "Proteína", "type": "single", "choices": [ { "id": "pollo", "label": "Pollo a la plancha", "price": 25 }, { "id": "camaron", "label": "Camarón", "price": 32 }, { "id": "ninguna", "label": "Ninguna", "price": 0 } ] },
+        { "id": "aderezos", "title": "Aderezos", "type": "single", "choices": [ { "id": "limon", "label": "Limón", "price": 0 }, { "id": "tahini", "label": "Tahini", "price": 4 }, { "id": "miel_mostaza", "label": "Miel y Mostaza", "price": 4 } ] }
+      ]
+    },
+    { "id": "pizza-mexicana", "categoryId": "food", "subcategoryId": "pizzas", "name": "Pizza Mexicana", "description": "Queso fundido con jalapeño, chorizo y elote.", "price": 128,
+      "options": [
+        { "id": "tamano", "title": "Tamaño", "type": "single", "choices": [ { "id": "chica", "label": "Chica", "price": -40 }, { "id": "mediana", "label": "Mediana", "price": 0 }, { "id": "grande", "label": "Grande", "price": 60 } ] },
+        { "id": "toppings", "title": "Toppings extra", "type": "multiple", "choices": [ { "id": "extra_qs", "label": "Extra Queso", "price": 18 }, { "id": "jalapeño", "label": "Jalapeño extra", "price": 8 }, { "id": "chorizo_extra", "label": "Chorizo extra", "price": 22 } ] }
+      ]
+    },
+    { "id": "hamburguesa-hacienda", "categoryId": "food", "subcategoryId": "hamburguesas", "name": "Hamburguesa Hacienda", "description": "Carne jugosa con queso, tocino y aderezo de chipotle.", "price": 112,
+      "options": [
+        { "id": "termino", "title": "Término", "type": "single", "choices": [ { "id": "rara", "label": "Rara", "price": 0 }, { "id": "tres_cuartos", "label": "3/4", "price": 0 }, { "id": "bien_hecha", "label": "Bien hecha", "price": 0 } ] },
+        { "id": "extras", "title": "Extras", "type": "multiple", "choices": [ { "id": "tocino_extra", "label": "Tocino extra", "price": 15 }, { "id": "queso_extra", "label": "Queso extra", "price": 12 }, { "id": "huevo", "label": "Huevo", "price": 10 } ] }
+      ]
+    },
+    { "id": "agua-horchata", "categoryId": "drinks", "subcategoryId": "aguas", "name": "Agua de Horchata", "description": "Bebida cremosa con canela y arroz.", "price": 29,
+      "options": [
+        { "id": "tamano", "title": "Tamaño", "type": "single", "choices": [ { "id": "chico", "label": "Chico", "price": -10 }, { "id": "normal", "label": "Normal", "price": 0 }, { "id": "grande", "label": "Grande", "price": 8 } ] },
+        { "id": "hielos", "title": "Hielos", "type": "single", "choices": [ { "id": "ninguno", "label": "Sin hielo", "price": 0 }, { "id": "normal", "label": "Normal", "price": 0 } ] }
+      ]
+    },
+    { "id": "refresco-cola", "categoryId": "drinks", "subcategoryId": "refrescos", "name": "Refresco de Cola", "description": "Bebida gaseosa bien fría con mucho hielo.", "price": 26 },
+    { "id": "pastel-tres-leches", "categoryId": "desserts", "subcategoryId": "pasteles", "name": "Pastel de Tres Leches", "description": "Porción suave con fruta fresca y crema.", "price": 48 }
+  ],
+  "promotions": [
+    { "id": "promo-tacos-1", "categoryId": "food", "dishId": "taco-al-pastor", "title": "Promoción del Día", "subtitle": "2 tacos al pastor + bebida natural" },
+    { "id": "promo-pizza-1", "categoryId": "food", "dishId": "pizza-mexicana", "title": "Banner Especial", "subtitle": "Pizza mexicana con chorizo y jalapeño" }
+  ]
+}
