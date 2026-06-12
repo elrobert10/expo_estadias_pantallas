@@ -53,14 +53,26 @@
         { "id": "extras", "title": "Extras", "type": "multiple", "choices": [ { "id": "tocino_extra", "label": "Tocino extra", "price": 15 }, { "id": "queso_extra", "label": "Queso extra", "price": 12 }, { "id": "huevo", "label": "Huevo", "price": 10 } ] }
       ]
     },
+    { "id": "taco-campechano", "categoryId": "food", "subcategoryId": "tacos", "name": "Taco Campechano", "description": "Mezcla de bistec y chorizo con cebolla asada y cilantro.", "price": 49 },
+    { "id": "taco-arrachera", "categoryId": "food", "subcategoryId": "tacos", "name": "Taco de Arrachera", "description": "Arrachera marinada con guacamole y salsa verde tatemada.", "price": 54 },
+    { "id": "ensalada-pollo-parrilla", "categoryId": "food", "subcategoryId": "ensaladas", "name": "Ensalada de Pollo a la Parrilla", "description": "Lechugas mixtas, jitomate cherry, pepino y pollo a la parrilla.", "price": 79 },
+    { "id": "coctel-camaron", "categoryId": "food", "subcategoryId": "mariscos", "name": "Cóctel de Camarón", "description": "Camarón cocido en salsa de tomate, aguacate y cebolla morada.", "price": 126 },
+    { "id": "tostada-atun", "categoryId": "food", "subcategoryId": "mariscos", "name": "Tostada de Atún", "description": "Atún fresco con soya cítrica, pepino, aguacate y ajonjolí.", "price": 98 },
+    { "id": "pizza-hawaiana", "categoryId": "food", "subcategoryId": "pizzas", "name": "Pizza Hawaiana", "description": "Queso mozzarella, jamón horneado y piña caramelizada.", "price": 132 },
+    { "id": "pizza-cuatro-quesos", "categoryId": "food", "subcategoryId": "pizzas", "name": "Pizza Cuatro Quesos", "description": "Mezcla cremosa de mozzarella, gouda, parmesano y manchego.", "price": 146 },
+    { "id": "hamburguesa-bbq", "categoryId": "food", "subcategoryId": "hamburguesas", "name": "Hamburguesa BBQ", "description": "Carne de res, aros de cebolla, queso y salsa barbecue artesanal.", "price": 118 },
+    { "id": "hamburguesa-doble-queso", "categoryId": "food", "subcategoryId": "hamburguesas", "name": "Hamburguesa Doble Queso", "description": "Doble carne con cheddar, pepinillos y aderezo especial.", "price": 129 },
     { "id": "agua-horchata", "categoryId": "drinks", "subcategoryId": "aguas", "name": "Agua de Horchata", "description": "Bebida cremosa con canela y arroz.", "price": 29,
       "options": [
         { "id": "tamano", "title": "Tamaño", "type": "single", "choices": [ { "id": "chico", "label": "Chico", "price": -10 }, { "id": "normal", "label": "Normal", "price": 0 }, { "id": "grande", "label": "Grande", "price": 8 } ] },
         { "id": "hielos", "title": "Hielos", "type": "single", "choices": [ { "id": "ninguno", "label": "Sin hielo", "price": 0 }, { "id": "normal", "label": "Normal", "price": 0 } ] }
       ]
     },
+    { "id": "agua-jamaica", "categoryId": "drinks", "subcategoryId": "aguas", "name": "Agua de Jamaica", "description": "Infusión natural de flor de jamaica con toque de limón.", "price": 28 },
     { "id": "refresco-cola", "categoryId": "drinks", "subcategoryId": "refrescos", "name": "Refresco de Cola", "description": "Bebida gaseosa bien fría con mucho hielo.", "price": 26 },
-    { "id": "pastel-tres-leches", "categoryId": "desserts", "subcategoryId": "pasteles", "name": "Pastel de Tres Leches", "description": "Porción suave con fruta fresca y crema.", "price": 48 }
+    { "id": "cafe-olla", "categoryId": "drinks", "subcategoryId": "cafes", "name": "Café de Olla", "description": "Café tradicional con canela y piloncillo.", "price": 34 },
+    { "id": "pastel-tres-leches", "categoryId": "desserts", "subcategoryId": "pasteles", "name": "Pastel de Tres Leches", "description": "Porción suave con fruta fresca y crema.", "price": 48 },
+    { "id": "helado-vainilla", "categoryId": "desserts", "subcategoryId": "helados", "name": "Helado de Vainilla", "description": "Copa de helado artesanal con jarabe de chocolate.", "price": 39 }
   ],
   "promotions": [
     { "id": "promo-tacos-1", "categoryId": "food", "dishId": "taco-al-pastor", "title": "Promoción del Día", "subtitle": "2 tacos al pastor + bebida natural" },

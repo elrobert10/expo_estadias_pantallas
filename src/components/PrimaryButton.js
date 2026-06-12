@@ -1,5 +1,6 @@
 import React from 'react';
 import { TouchableOpacity, Text, StyleSheet } from 'react-native';
+import { colors, radius } from '../theme/design';
 
 export default function PrimaryButton({ title, onPress, style, disabled }) {
   return (
@@ -10,8 +11,15 @@ export default function PrimaryButton({ title, onPress, style, disabled }) {
 }
 
 const styles = StyleSheet.create({
-  button: { backgroundColor: '#21ba45', paddingVertical: 12, paddingHorizontal: 16, borderRadius: 10, alignItems: 'center', justifyContent: 'center' },
-  label: { color: '#000', fontWeight: '700' },
-  disabled: { backgroundColor: '#a8d6b3' },
-  labelDisabled: { color: '#6b6b6b' }
+  button: {
+    backgroundColor: colors.brand,
+    paddingVertical: 13,
+    paddingHorizontal: 16,
+    borderRadius: radius.md,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  label: { color: '#fff9f2', fontWeight: '800', letterSpacing: 0.2 },
+  disabled: { backgroundColor: '#ddb98c' },
+  labelDisabled: { color: 'rgba(255,255,255,0.8)' }
 });
